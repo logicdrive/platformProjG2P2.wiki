@@ -1,6 +1,7 @@
 이번 가이드에서는 편리한 요청 및 검증을 위해서 개발된 serverTester 프로그램 사용법에 관해 공부해 봅니다.  
 
 ### 1. User 서비스 실행하기  
+---  
 테스트를 위해서 User 서비스를 실행시켜야 합니다.  
 자세한 가이드는 '프로젝트 입문 가이드 1 > 3. 서비스 실행시켜 보기'를 참조해 주시길 바립니다.  
 
@@ -20,6 +21,7 @@ http -v GET http://localhost:8082/sanityCheck
 ```
 
 ### 2. serverTester 프로그램 활용하기  
+---  
 1. ./externalTool/serverTester/ServerTesterRelease 경로로 이동합니다.  
 2. ServerTester.exe 실행파일을 엽니다.
 
@@ -54,6 +56,7 @@ http -v GET http://localhost:8082/sanityCheck
 11. '초기화' 버튼을 눌러서 모든 UI 및 설정을 초기화시켜 봅니다.   
 
 ### 3. serverTester 프로그램에 테스트 항목 추가하기  
+---  
 serverTester에 테스트 항목을 추가하기 위한 방법을 알아봅니다.  
 serverTester은 testItem 디렉토리에서 .xml 파일을 불러와서 테스트 항목을 구성시키기 때문에 이 부분을 수정하면 새로운 테스트 항목을 추가하거나 수정시킬 수 있습니다.  
 

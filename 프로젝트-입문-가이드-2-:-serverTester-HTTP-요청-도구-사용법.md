@@ -65,5 +65,5 @@ serverTester은 testItem 디렉토리에서 .xml 파일을 불러와서 테스�
 <img src="https://github.com/logicdrive/platformProjG2P2/assets/122352103/82ad2604-09ec-4b2b-9607-7f778ffb2cfa" width="600" height="500"/>
 
 2. 다음과 같은 설정 내역들을 확인할 수 있습니다. 기본적인 문법들은 별로 어렵지 않으니, 실제 예제들을 보면서 학습해 보시길 바랍니다.  
-> status 태그에 들어간 값은 상태 값을 체크하기 위해서 정규식을 사용할 수 있습니다.  
+> type="status" 속성을 가진 check 태그에 들어간 값은 상태 값을 체크하기 위해서 정규식을 사용할 수 있습니다.  
 정규식에 대한 자세한 내용은 'https://chrisjune-13837.medium.com/정규식-튜토리얼-예제를-통한-cheatsheet-번역-61c3099cdca8' 링크를 참조해 주세요.  
